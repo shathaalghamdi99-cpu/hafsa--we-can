@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مدرسة حفصة بنت عمر | تحدي الأبطال - We Can 2 (نسخة ١٤٤٨)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'sans-serif'],
+            en: ['Fredoka', 'Cairo', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root { --bg-grid: rgba(99, 102, 241, 0.08); }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #eef2ff;
+      background-image:
+        linear-gradient(var(--bg-grid) 1.5px, transparent 1.5px),
+        linear-gradient(90deg, var(--bg-grid) 1.5px, transparent 1.5px);
+      background-size: 28px 28px;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .ltr-en { direction: ltr; unicode-bidi: isolate; font-family: 'Fredoka', 'Cairo', sans-serif; }
+    .rbx-btn { position: relative; transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease; border-width: 3px; box-shadow: 0 6px 0 rgba(15, 23, 42, 0.25); }
+    .rbx-btn:hover:not(:disabled) { filter: brightness(1.04); transform: translateY(-1px); }
+    .rbx-btn:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 rgba(15, 23, 42, 0.25); }
+    .rbx-btn-green { background: linear-gradient(180deg, #22c55e 0%, #16a34a 100%); border-color: #14532d; color: #fff; box-shadow: 0 6px 0 #14532d; }
+    .rbx-btn-blue { background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%); border-color: #0c4a6e; color: #fff; box-shadow: 0 6px 0 #0c4a6e; }
+    .rbx-btn-pink { background: linear-gradient(180deg, #f472b6 0%, #db2777 100%); border-color: #831843; color: #fff; box-shadow: 0 6px 0 #831843; }
+    .rbx-btn-amber { background: linear-gradient(180deg, #fbbf24 0%, #f59e0b 100%); border-color: #92400e; color: #451a03; box-shadow: 0 6px 0 #92400e; }
+    .rbx-btn-purple { background: linear-gradient(180deg, #a78bfa 0%, #7c3aed 100%); border-color: #4c1d95; color: #fff; box-shadow: 0 6px 0 #4c1d95; }
+    .rbx-btn-white { background: #ffffff; border-color: #1e293b; color: #0f172a; box-shadow: 0 5px 0 #94a3b8; }
+    .rbx-card { border: 3px solid #1e293b; box-shadow: 0 7px 0 #cbd5e1; border-radius: 1.5rem; background: #ffffff; }
+    .rbx-card-dark { border: 3px solid #0f172a; box-shadow: 0 8px 0 #020617; border-radius: 1.5rem; }
+    @keyframes popIn { 0% { transform: scale(0.92); opacity: 0; } 70% { transform: scale(1.03); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+    .animate-pop { animation: popIn 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards; }
+    @keyframes jumpCheer { 0%, 100% { transform: translateY(0) scale(1); } 40% { transform: translateY(-18px) scale(1.06); } 70% { transform: translateY(-6px) scale(1.02); } }
+    .animate-jump { animation: jumpCheer 0.55s ease-in-out; }
+    @keyframes shakeOops { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-8px); } 50% { transform: translateX(8px); } 75% { transform: translateX(-5px); } }
+    .animate-shake { animation: shakeOops 0.38s ease-in-out; }
+    @keyframes floatUp { 0% { opacity: 1; transform: translate(-50%, 0) scale(1); } 100% { opacity: 0; transform: translate(-50%, -70px) scale(1.25); } }
+    .floating-xp { position: fixed; z-index: 60; pointer-events: none; font-weight: 900; font-size: 1.35rem; text-shadow: 0 3px 0 #0f172a; animation: floatUp 0.95s ease-out forwards; }
+    .confetti-piece { position: fixed; top: -16px; z-index: 70; width: 11px; height: 11px; border-radius: 3px; pointer-events: none; animation: confettiFall linear forwards; }
+    @keyframes confettiFall { to { transform: translateY(105vh) rotate(720deg); opacity: 0.9; } }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b-4 border-slate-900 shadow-md">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-3 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 border-3 border-slate-900 shadow-[0_4px_0_#0f172a] flex items-center justify-center text-2xl sm:text-3xl shrink-0" aria-hidden="true">🧱</div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-lg sm:text-xl font-black text-slate-900 leading-tight">مدرسة حفصة بنت عمر</h1>
+            <span class="px-2.5 py-0.5 rounded-xl text-xs font-black bg-amber-300 text-amber-950 border-2 border-slate-900 shadow-[0_2px_0_#0f172a]">We Can 2 • نسخة ١٤٤٨</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5 mt-1">
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-[11px] sm:text-xs font-extrabold bg-emerald-100 text-emerald-900 border border-emerald-400">👩‍🏫 المعلمة/ شذى الغامدي</span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-[11px] sm:text-xs font-extrabold bg-sky-100 text-sky-900 border border-sky-400">🌟 المديرة جواهر القحطاني</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <nav class="flex flex-wrap items-center gap-1.5" aria-label="التنقل الرئيسي">
+          <button id="navPlay" type="button" onclick="switchView('play')" class="rbx-btn rbx-btn-green px-3.5 py-2 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1.5"><span>🎮</span><span>ساحة اللعب</span></button>
+          <button id="navAvatar" type="button" onclick="switchView('avatar')" class="rbx-btn rbx-btn-purple px-3.5 py-2 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1.5"><span>🧑‍🚀</span><span>شخصيتي</span></button>
+          <button id="navLeaderboard" type="button" onclick="switchView('leaderboard')" class="rbx-btn rbx-btn-amber px-3.5 py-2 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1.5"><span>🏆</span><span>المتصدرون</span></button>
+          <button id="navTeacher" type="button" onclick="switchView('teacher')" class="rbx-btn rbx-btn-white px-3.5 py-2 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1.5"><span>🔒</span><span>لوحة المعلمة</span></button>
+        </nav>
+        <button id="soundToggleBtn" type="button" onclick="toggleSound()" class="rbx-btn rbx-btn-white px-3 py-2 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1">
+          <span id="soundIcon">🔊</span><span id="soundText" class="hidden sm:inline">الأصوات</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="toastBanner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden max-w-md w-[92%] bg-slate-900 text-white border-2 border-amber-400 px-4 py-3 rounded-2xl shadow-2xl text-sm font-bold flex items-center justify-between gap-3">
+    <span id="toastText"></span>
+    <button type="button" onclick="hideToast()" class="text-amber-300 hover:text-white font-black px-2">✕</button>
+  </div>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-5 py-6 space-y-6">
+    <section id="viewPlay" class="space-y-6">
+      <div id="lobbyPanel" class="space-y-6">
+        <div class="rbx-card-dark bg-gradient-to-l from-indigo-900 via-slate-900 to-purple-900 text-white p-4 sm:p-5">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2"><span class="text-2xl">⚔️</span><h2 class="text-base sm:text-lg font-black">تحدي الأبطال: بنين ضد بنات</h2></div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="triggerCheerSample()" class="px-3 py-1 rounded-full text-xs font-black bg-emerald-400 text-slate-950 border-2 border-slate-900 hover:brightness-105">📣 هتف وتشجيع</button>
+              <span id="miniBattleLeader" class="px-3 py-1 rounded-full text-xs font-black bg-amber-400 text-slate-950 border-2 border-slate-900">التعادل الآن!</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm font-black mb-2">
+            <div class="flex items-center gap-2 text-sky-300"><span>👦 بنين:</span><span id="miniBoysScore">0 نقطة</span><span id="miniBoysStars" class="text-amber-300">⭐ 0</span></div>
+            <div class="flex items-center justify-end gap-2 text-pink-300"><span id="miniGirlsStars" class="text-amber-300">0 ⭐</span><span id="miniGirlsScore">0 نقطة</span><span>:بنات 👧</span></div>
+          </div>
+          <div class="w-full h-5 bg-slate-800 rounded-full border-2 border-slate-950 overflow-hidden flex">
+            <div id="miniBarBoys" class="h-full bg-gradient-to-l from-sky-400 to-blue-600 transition-all duration-500" style="width: 50%"></div>
+            <div id="miniBarGirls" class="h-full bg-gradient-to-r from-pink-400 to-rose-600 transition-all duration-500" style="width: 50%"></div>
+          </div>
+        </div>
+
+        <div class="rbx-card p-5 sm:p-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+            <div class="lg:col-span-8 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-xl font-black text-slate-900">1️⃣ اختر فصلك واسمك للعب</h2>
+                <span class="px-3 py-1 rounded-xl text-xs font-extrabold bg-emerald-100 text-emerald-900 border-2 border-emerald-400">الحفظ تلقائي باسمك ✅</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button id="btnClassBoys" type="button" onclick="selectRosterSection('boys')" class="rbx-btn rbx-btn-blue p-3.5 rounded-2xl text-right flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3"><span class="text-3xl">👦</span><div><div class="font-black text-base">صف ثاني تحفيظ بنين</div><div class="text-xs opacity-90 font-bold">20 بطل مستعد للتحدي</div></div></div>
+                  <span id="checkBoys" class="w-7 h-7 rounded-full bg-white text-sky-700 font-black flex items-center justify-center text-sm">✓</span>
+                </button>
+                <button id="btnClassGirls" type="button" onclick="selectRosterSection('girls')" class="rbx-btn rbx-btn-white p-3.5 rounded-2xl text-right flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3"><span class="text-3xl">👧</span><div><div class="font-black text-base">صف ثاني تحفيظ بنات</div><div class="text-xs text-slate-600 font-bold">19 بطلة مستعدة للتحدي</div></div></div>
+                  <span id="checkGirls" class="w-7 h-7 rounded-full border-2 border-slate-300 text-transparent font-black flex items-center justify-center text-sm">✓</span>
+                </button>
+              </div>
+              <div>
+                <label for="studentSelect" class="block text-sm font-black text-slate-800 mb-1.5">اختر اسمك من قائمة <span id="selectedSectionLabel" class="text-sky-700">صف ثاني تحفيظ بنين</span>:</label>
+                <select id="studentSelect" onchange="onStudentSelected(this.value)" class="w-full rounded-2xl border-3 border-slate-900 bg-slate-50 focus:bg-white focus:outline-none px-4 py-3 text-base font-extrabold text-slate-900 shadow-[0_4px_0_#cbd5e1]"></select>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 bg-gradient-to-b from-purple-100 via-sky-50 to-amber-50 rounded-3xl border-3 border-slate-900 shadow-[0_6px_0_#94a3b8] p-4 text-center">
+              <div class="text-xs font-black text-purple-900 mb-1">شخصيتك في السباق</div>
+              <div id="lobbyAvatarPreview" class="w-28 h-28 mx-auto flex items-center justify-center"></div>
+              <div id="lobbyHeroName" class="font-black text-lg text-slate-900 mt-1">البطل</div>
+              <div class="flex items-center justify-center gap-2 mt-2">
+                <span class="px-2.5 py-1 rounded-xl bg-amber-300 border-2 border-slate-900 text-xs font-black">🪙 <span id="lobbyCoins">0</span></span>
+                <span class="px-2.5 py-1 rounded-xl bg-emerald-300 border-2 border-slate-900 text-xs font-black">⭐ <span id="lobbyTotalStars">0</span></span>
+              </div>
+              <button type="button" onclick="switchView('avatar')" class="mt-3 w-full rbx-btn rbx-btn-purple py-2 px-3 rounded-xl text-xs font-black">🎨 صمّم / غيّر شخصيتك</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <h2 class="text-xl font-black text-slate-900 px-1">2️⃣ اختر المرحلة (الوحدة) وابدأ السباق ضد الزمن! ⏱️</h2>
+          <div id="unitsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+        </div>
+      </div>
+
+      <div id="quizArena" class="hidden space-y-4 animate-pop">
+        <div class="rbx-card-dark bg-slate-900 text-white p-4 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div id="arenaAvatar" class="w-14 h-14 bg-slate-800 rounded-2xl border-2 border-amber-400 flex items-center justify-center shrink-0"></div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span id="arenaHeroName" class="font-black text-base text-amber-300">البطل</span>
+                <span id="arenaUnitBadge" class="px-2.5 py-0.5 rounded-lg bg-purple-600 text-white text-xs font-black">Unit 2</span>
+              </div>
+              <div class="text-xs text-slate-300 font-bold" id="arenaProgressText">سؤال 1 من 10</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div id="streakBadge" class="hidden px-3 py-1.5 rounded-xl bg-orange-500 text-white border-2 border-orange-950 font-black text-sm flex items-center gap-1"><span>🔥</span><span id="streakCount">0</span></div>
+            <div class="px-3.5 py-1.5 rounded-xl bg-sky-500 text-white border-2 border-sky-950 font-black text-sm ltr-en flex items-center gap-1.5" dir="ltr"><span>⏱️</span><span id="liveTimer">00:00.0</span></div>
+            <div class="px-3.5 py-1.5 rounded-xl bg-emerald-500 text-white border-2 border-emerald-950 font-black text-sm flex items-center gap-1"><span>⭐</span><span id="arenaLiveScore">0</span></div>
+            <button type="button" onclick="quitQuizToLobby()" class="px-3 py-1.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-xs font-black border-2 border-slate-950">خروج</button>
+          </div>
+        </div>
+
+        <div class="w-full h-4 bg-white rounded-full border-3 border-slate-900 overflow-hidden shadow-sm">
+          <div id="arenaProgressBar" class="h-full bg-gradient-to-l from-amber-400 via-emerald-400 to-sky-500 transition-all duration-300" style="width: 10%"></div>
+        </div>
+
+        <div id="questionCard" class="rbx-card p-6 sm:p-8 text-center">
+          <div id="questionEmoji" class="text-6xl sm:text-7xl mb-3 select-none">🍌</div>
+          <h3 id="questionTextEn" class="ltr-en text-2xl sm:text-4xl font-bold text-slate-900 mb-4" dir="ltr"></h3>
+          <button type="button" onclick="speakCurrentQuestion()" class="rbx-btn rbx-btn-blue px-5 py-2 rounded-2xl text-sm font-black inline-flex items-center gap-2 mb-6">
+            <span>🔊</span><span class="ltr-en" dir="ltr">Listen</span>
+          </button>
+          <div id="optionsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto" dir="ltr"></div>
+          <div id="feedbackBox" class="hidden max-w-2xl mx-auto mt-6 p-4 rounded-2xl border-3 text-right animate-pop">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div id="feedbackTitle" class="font-black text-lg"></div>
+                <div id="feedbackDetailEn" class="ltr-en text-sm font-bold mt-0.5" dir="ltr"></div>
+              </div>
+              <button id="nextQuestionBtn" type="button" onclick="goNextQuestion()" class="rbx-btn rbx-btn-green px-6 py-2.5 rounded-xl font-black text-base shrink-0">التالي ←</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="victoryCard" class="hidden rbx-card p-6 sm:p-8 text-center animate-pop bg-gradient-to-b from-amber-50 via-white to-sky-50">
+        <div id="victoryAvatar" class="w-32 h-32 mx-auto mb-2 animate-jump"></div>
+        <h3 id="victoryHeading" class="text-2xl sm:text-3xl font-black text-slate-900">🎉 رائع يا بطل! أنهيت المرحلة!</h3>
+        <p id="victorySubtitle" class="text-base font-bold text-slate-600 mt-1"></p>
+        <div id="victoryStars" class="text-4xl sm:text-5xl my-4 tracking-widest">⭐⭐⭐</div>
+        <div class="max-w-xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-3 my-5">
+          <div class="rounded-2xl bg-emerald-100 border-3 border-slate-900 p-3 shadow-[0_4px_0_#94a3b8]"><div class="text-xs font-black text-emerald-900">الدرجة</div><div id="vicScore" class="text-2xl font-black text-emerald-700 mt-1">10/10</div></div>
+          <div class="rounded-2xl bg-sky-100 border-3 border-slate-900 p-3 shadow-[0_4px_0_#94a3b8]"><div class="text-xs font-black text-sky-900">الزمن</div><div id="vicTime" class="text-xl font-black text-sky-700 mt-1.5 ltr-en" dir="ltr">00:24.3</div></div>
+          <div class="rounded-2xl bg-amber-100 border-3 border-slate-900 p-3 shadow-[0_4px_0_#94a3b8]"><div class="text-xs font-black text-amber-900">العملات</div><div id="vicCoins" class="text-2xl font-black text-amber-700 mt-1">+50</div></div>
+          <div class="rounded-2xl bg-purple-100 border-3 border-slate-900 p-3 shadow-[0_4px_0_#94a3b8]"><div class="text-xs font-black text-purple-900">نقاط XP</div><div id="vicXP" class="text-2xl font-black text-purple-700 mt-1">+120</div></div>
+        </div>
+        <div id="vicNewRecordBadge" class="hidden inline-block px-4 py-1.5 rounded-full bg-amber-400 text-slate-950 border-2 border-slate-900 font-black text-sm mb-5">🏆 رقم قياسي جديد لك!</div>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <button type="button" onclick="replayCurrentUnit()" class="rbx-btn rbx-btn-amber px-6 py-3 rounded-2xl font-black text-base">🔄 العب مرة ثانية وحسّن وقتك</button>
+          <button type="button" onclick="switchView('leaderboard')" class="rbx-btn rbx-btn-purple px-6 py-3 rounded-2xl font-black text-base">🏆 شاهد لوحة المتصدرين</button>
+          <button type="button" onclick="quitQuizToLobby()" class="rbx-btn rbx-btn-white px-6 py-3 rounded-2xl font-black text-base">العودة للمراحل</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="viewAvatar" class="hidden animate-pop">
+      <div class="rbx-card p-5 sm:p-7">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b-3 border-slate-200 mb-6">
+          <div><h2 class="text-2xl font-black text-slate-900">🧑‍🚀 مصمّم شخصية روبلوكس</h2><p class="text-sm font-bold text-slate-600">صمّم بطلك المفضل وسمّه باسمك الحماسي للظهور في لوحة المتصدرين!</p></div>
+          <div class="px-3.5 py-2 rounded-2xl bg-sky-100 border-2 border-sky-400 text-xs sm:text-sm font-black text-sky-900">الطالب الحالي: <span id="avatarOwnerLabel"></span></div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-5 bg-gradient-to-b from-indigo-100 via-purple-50 to-amber-50 rounded-3xl border-3 border-slate-900 shadow-[0_6px_0_#94a3b8] p-6 text-center">
+            <div id="creatorAvatarPreview" class="w-48 h-48 mx-auto flex items-center justify-center"></div>
+            <div id="creatorNamePreview" class="mt-3 text-2xl font-black text-slate-900">البطل</div>
+            <div class="mt-4">
+              <label for="heroNicknameInput" class="block text-sm font-black text-slate-800 mb-1.5">اسم الشخصية / اللقب:</label>
+              <input id="heroNicknameInput" type="text" maxlength="18" oninput="updateAvatarDraft('nickname', this.value)" class="w-full text-center rounded-2xl border-3 border-slate-900 bg-white px-4 py-2.5 font-extrabold text-base" />
+            </div>
+            <button type="button" onclick="saveAvatarConfig()" class="mt-4 w-full rbx-btn rbx-btn-green py-3 rounded-2xl font-black text-lg">💾 حفظ الشخصية والبدء</button>
+          </div>
+          <div class="lg:col-span-7 space-y-5">
+            <div><h3 class="text-sm font-black text-slate-800 mb-2">لون البشرة:</h3><div id="skinOptions" class="flex flex-wrap gap-2.5"></div></div>
+            <div><h3 class="text-sm font-black text-slate-800 mb-2">لون الملابس:</h3><div id="outfitOptions" class="flex flex-wrap gap-2.5"></div></div>
+            <div><h3 class="text-sm font-black text-slate-800 mb-2">الشعر / غطاء الرأس:</h3><div id="hatOptions" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div></div>
+            <div><h3 class="text-sm font-black text-slate-800 mb-2">تعابير الوجه:</h3><div id="faceOptions" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div></div>
+            <div><h3 class="text-sm font-black text-slate-800 mb-2">إكسسوار القوة:</h3><div id="accOptions" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="viewLeaderboard" class="hidden space-y-6 animate-pop">
+      <div class="rbx-card-dark bg-gradient-to-br from-slate-900 via-indigo-950 to-purple-950 text-white p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <div><h2 class="text-2xl font-black flex items-center gap-2"><span>⚔️</span><span>حلبة تنافس الفصلين (بنين ضد بنات)</span></h2><p class="text-xs sm:text-sm text-indigo-200 font-bold mt-1">الترتيب يعتمد على مجموع النجوم، النقاط الصحيحة، ومتوسط السرعة!</p></div>
+          <div id="bigBattleBadge" class="px-4 py-2 rounded-2xl bg-amber-400 text-slate-950 border-3 border-slate-900 font-black text-sm self-start">التعادل الآن!</div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+          <div class="bg-sky-900/50 border-3 border-sky-400 rounded-2xl p-4 flex items-center justify-between">
+            <div><div class="text-lg font-black text-sky-200">👦 صف ثاني تحفيظ بنين</div><div class="text-xs text-sky-100 font-bold mt-1">متوسط السرعة: <span id="battleBoysAvgTime" class="ltr-en" dir="ltr">--</span></div></div>
+            <div class="text-left"><div id="battleBoysPoints" class="text-3xl font-black text-white">0</div><div id="battleBoysStars" class="text-sm font-black text-amber-300">⭐ 0 نجمة</div></div>
+          </div>
+          <div class="bg-pink-900/50 border-3 border-pink-400 rounded-2xl p-4 flex items-center justify-between">
+            <div><div class="text-lg font-black text-pink-200">👧 صف ثاني تحفيظ بنات</div><div class="text-xs text-pink-100 font-bold mt-1">متوسط السرعة: <span id="battleGirlsAvgTime" class="ltr-en" dir="ltr">--</span></div></div>
+            <div class="text-left"><div id="battleGirlsPoints" class="text-3xl font-black text-white">0</div><div id="battleGirlsStars" class="text-sm font-black text-amber-300">⭐ 0 نجمة</div></div>
+          </div>
+        </div>
+        <div class="w-full h-7 bg-slate-800 rounded-full border-3 border-slate-950 overflow-hidden flex shadow-inner">
+          <div id="bigBarBoys" class="h-full bg-gradient-to-l from-sky-400 to-blue-600 transition-all duration-500 flex items-center justify-center text-xs font-black" style="width: 50%">50%</div>
+          <div id="bigBarGirls" class="h-full bg-gradient-to-r from-pink-400 to-rose-600 transition-all duration-500 flex items-center justify-center text-xs font-black" style="width: 50%">50%</div>
+        </div>
+      </div>
+
+      <div class="rbx-card p-5 sm:p-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-5">
+          <div><h3 class="text-xl font-black text-slate-900">🏆 لوحة المتصدرين (الأعلى درجة ← الأسرع زمناً)</h3><p class="text-xs text-slate-600 font-bold">عند تعادل الدرجة يتصدر البطل الأسرع في الحل بالثواني!</p></div>
+          <div class="flex flex-wrap gap-2">
+            <select id="lbFilterClass" onchange="renderLeaderboard()" class="rounded-xl border-2 border-slate-900 bg-slate-50 px-3 py-2 text-xs sm:text-sm font-black">
+              <option value="all">الكل (بنين + بنات)</option>
+              <option value="boys">صف ثاني بنين</option>
+              <option value="girls">صف ثاني بنات</option>
+            </select>
+            <select id="lbFilterUnit" onchange="renderLeaderboard()" class="rounded-xl border-2 border-slate-900 bg-slate-50 px-3 py-2 text-xs sm:text-sm font-black">
+              <option value="total">المجموع الكلي</option>
+              <option value="unit2">Unit 2 فقط</option>
+              <option value="unit3">Unit 3 فقط</option>
+            </select>
+          </div>
+        </div>
+        <div id="leaderboardList" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <section id="viewTeacher" class="hidden space-y-6 animate-pop">
+      <div class="rbx-card p-5 sm:p-7">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b-3 border-slate-200">
+          <div><h2 class="text-2xl font-black text-slate-900">📋 لوحة متابعة المعلمة/ شذى الغامدي</h2><p class="text-sm font-bold text-slate-600">مدرسة حفصة بنت عمر • المديرة جواهر القحطاني • We Can 2 (١٤٤٨)</p></div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="exportCSV()" class="rbx-btn rbx-btn-green px-4 py-2 rounded-xl text-xs sm:text-sm font-black">📊 تصدير CSV</button>
+            <button type="button" onclick="openPinSettingsModal()" class="rbx-btn rbx-btn-amber px-4 py-2 rounded-xl text-xs sm:text-sm font-black">🔑 تغيير الرقم السري</button>
+            <button type="button" onclick="lockTeacherDashboard()" class="rbx-btn rbx-btn-purple px-4 py-2 rounded-xl text-xs sm:text-sm font-black">🔒 قفل اللوحة</button>
+            <button type="button" onclick="openResetModal()" class="rbx-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-black bg-rose-500 text-white border-rose-900 shadow-[0_5px_0_#881337]">🗑️ تصفير السجلات</button>
+          </div>
+        </div>
+        <div class="mt-3 px-4 py-2 rounded-2xl bg-amber-50 border-2 border-amber-300 text-xs font-extrabold text-amber-900 flex flex-wrap items-center justify-between gap-2">
+          <span>🛡️ الرقم السري الافتراضي: <span class="ltr-en font-black bg-white px-2 py-0.5 rounded border border-amber-400">1448</span>.</span>
+          <button type="button" onclick="openPinSettingsModal()" class="underline font-black text-amber-950 hover:text-amber-700">تغييره الآن</button>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 my-5">
+          <div class="flex items-center gap-2">
+            <button id="tTabBoys" type="button" onclick="setTeacherClass('boys')" class="rbx-btn rbx-btn-blue px-4 py-2 rounded-xl text-sm font-black">👦 بنين (20)</button>
+            <button id="tTabGirls" type="button" onclick="setTeacherClass('girls')" class="rbx-btn rbx-btn-white px-4 py-2 rounded-xl text-sm font-black">👧 بنات (19)</button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <select id="tStatusFilter" onchange="renderTeacherDashboard()" class="rounded-xl border-2 border-slate-900 bg-slate-50 px-3 py-2 text-xs sm:text-sm font-black">
+              <option value="all">جميع الحالات</option>
+              <option value="done">أكملوا وحدة على الأقل</option>
+              <option value="none">لم يبدؤوا بعد</option>
+            </select>
+            <input id="tSearchInput" type="text" oninput="renderTeacherDashboard()" placeholder="ابحث باسم الطالب..." class="rounded-xl border-2 border-slate-900 bg-slate-50 px-3.5 py-2 text-xs sm:text-sm font-bold" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-5">
+          <div class="rounded-2xl bg-slate-100 border-2 border-slate-900 p-3.5"><div class="text-xs font-extrabold text-slate-600">إجمالي الفصل</div><div id="kpiTotal" class="text-2xl font-black text-slate-900 mt-1">20</div></div>
+          <div class="rounded-2xl bg-emerald-100 border-2 border-slate-900 p-3.5"><div class="text-xs font-extrabold text-emerald-800">مشاركون</div><div id="kpiActive" class="text-2xl font-black text-emerald-800 mt-1">0</div></div>
+          <div class="rounded-2xl bg-amber-100 border-2 border-slate-900 p-3.5"><div class="text-xs font-extrabold text-amber-800">مجموع النجوم</div><div id="kpiStars" class="text-2xl font-black text-amber-800 mt-1">0</div></div>
+          <div class="rounded-2xl bg-sky-100 border-2 border-slate-900 p-3.5"><div class="text-xs font-extrabold text-sky-800">متوسط الدرجة</div><div id="kpiAvg" class="text-2xl font-black text-sky-800 mt-1">0/10</div></div>
+        </div>
+        <div class="overflow-x-auto rounded-2xl border-3 border-slate-900">
+          <table class="w-full text-right border-collapse min-w-[720px]">
+            <thead>
+              <tr class="bg-slate-900 text-white text-xs sm:text-sm font-black">
+                <th class="py-3 px-3">#</th><th class="py-3 px-3">الاسم والبطل</th><th class="py-3 px-3">Unit 2 (أفضل نتيجة / وقت)</th><th class="py-3 px-3">Unit 3 (أفضل نتيجة / وقت)</th><th class="py-3 px-3">العملات</th><th class="py-3 px-3">النجوم</th><th class="py-3 px-3">آخر نشاط</th>
+              </tr>
+            </thead>
+            <tbody id="teacherTableBody" class="divide-y-2 divide-slate-200 text-xs sm:text-sm bg-white"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="resetModal" class="fixed inset-0 z-50 hidden bg-slate-950/60 flex items-center justify-center p-4">
+    <div class="rbx-card max-w-md w-full p-6 animate-pop text-center">
+      <div class="text-5xl mb-2">⚠️</div>
+      <h3 class="text-xl font-black text-slate-900">تأكيد تصفير جميع السجلات</h3>
+      <p class="text-sm font-bold text-slate-600 mt-2">سيتم حذف جميع الدرجات والأوقات والشخصيات المحفوظة. هل أنت متأكد؟</p>
+      <div class="flex items-center justify-center gap-3 mt-6">
+        <button type="button" onclick="closeResetModal()" class="rbx-btn rbx-btn-white px-5 py-2.5 rounded-xl font-black text-sm">إلغاء</button>
+        <button type="button" onclick="confirmResetAll()" class="rbx-btn px-5 py-2.5 rounded-xl font-black text-sm bg-rose-600 text-white border-rose-950">نعم، احذف</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="teacherPinModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 flex items-center justify-center p-4">
+    <div class="rbx-card max-w-sm w-full p-6 animate-pop text-center border-4 border-slate-900 bg-gradient-to-b from-amber-50 to-white">
+      <div class="w-16 h-16 mx-auto mb-3 rounded-2xl bg-gradient-to-br from-purple-500 to-indigo-700 border-3 border-slate-900 flex items-center justify-center text-3xl">🔒</div>
+      <h3 class="text-xl font-black text-slate-900">دخول المعلمة فقط</h3>
+      <p class="text-xs font-bold text-slate-600 mt-1">أدخلي الرقم السري لفتح لوحة المتابعة</p>
+      <div class="mt-4">
+        <input id="teacherPinInput" type="password" inputmode="numeric" maxlength="12" placeholder="••••" onkeydown="if(event.key==='Enter') verifyTeacherPin()" class="w-full text-center tracking-[0.4em] text-2xl font-black ltr-en rounded-2xl border-3 border-slate-900 bg-white px-4 py-3" />
+        <div id="teacherPinError" class="hidden mt-2 text-xs font-black text-rose-600 bg-rose-50 border border-rose-300 rounded-xl py-1.5 px-3">الرقم السري غير صحيح! حاولي مرة أخرى.</div>
+      </div>
+      <div class="flex items-center justify-center gap-3 mt-5">
+        <button type="button" onclick="closeTeacherPinModal()" class="rbx-btn rbx-btn-white px-5 py-2.5 rounded-xl font-black text-sm">إلغاء</button>
+        <button type="button" onclick="verifyTeacherPin()" class="rbx-btn rbx-btn-green px-6 py-2.5 rounded-xl font-black text-sm">🔓 فتح اللوحة</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="changePinModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 flex items-center justify-center p-4">
+    <div class="rbx-card max-w-sm w-full p-6 animate-pop text-center border-4 border-slate-900">
+      <div class="text-4xl mb-2">🔑</div>
+      <h3 class="text-xl font-black text-slate-900">تغيير الرقم السري للوحة</h3>
+      <div class="mt-4 space-y-3 text-right">
+        <input id="newPinInput" type="password" inputmode="numeric" maxlength="12" placeholder="الرقم الجديد (4 أرقام+)" onkeydown="if(event.key==='Enter') saveNewTeacherPin()" class="w-full text-center tracking-widest text-xl font-black ltr-en rounded-2xl border-3 border-slate-900 bg-slate-50 px-4 py-2.5" />
+        <div id="changePinError" class="hidden text-xs font-black text-rose-600 bg-rose-50 border border-rose-300 rounded-xl py-1.5 px-3 text-center"></div>
+      </div>
+      <div class="flex items-center justify-center gap-3 mt-5">
+        <button type="button" onclick="closePinSettingsModal()" class="rbx-btn rbx-btn-white px-5 py-2.5 rounded-xl font-black text-sm">إلغاء</button>
+        <button type="button" onclick="saveNewTeacherPin()" class="rbx-btn rbx-btn-amber px-6 py-2.5 rounded-xl font-black text-sm">💾 حفظ الرقم</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'hafsa_rbx_wecan2_1448_v1';
+    const TEACHER_PIN_KEY = 'hafsa_teacher_pin_1448_v1';
+    const DEFAULT_TEACHER_PIN = '1448';
+
+    const ROSTERS = {
+      boys: {
+        label: 'صف ثاني تحفيظ بنين',
+        short: 'بنين',
+        students: [
+          'إبراهيم ابن نايف بن العنزي',
+          'أمير ابن سعد بن خالد',
+          'بتال ابن منذر بن الحديثي',
+          'تركي ابن خالد بن القحطاني',
+          'شيبان ابن جزاء بن العتيبي',
+          'حمود ابن فهد بن القحطاني',
+          'خالد ابن محمد بن القحطاني',
+          'راكان مشعل القريني',
+          'ريان ابن محمد بن العتيبي',
+          'زبن ابن مهفل بن السبيعي',
+          'سطام ابن سويلم ابن القحطاني',
+          'سعود ابن مشعل بن المطيري',
+          'سعود عبدالله الرشيدي',
+          'طلال ابن عاطف بن باهيري',
+          'عبدالرحمن ابن عبدالله بن آل عتيق',
+          'عبدالله ابن بدر بن العتيبي',
+          'عبدالله ابن حاتم بن سلطان',
+          'مالك ابن عايد بن النفعي',
+          'مبارك ابن محمد بن سفران',
+          'مهند ابن محمد بن الدوسري'
+        ]
+      },
+      girls: {
+        label: 'صف ثاني تحفيظ بنات',
+        short: 'بنات',
+        students: [
+          'أفنان بنت كدم بن القحطاني',
+          'أميرة بنت سامي بن الصفياني',
+          'بيان صالح ابودواس',
+          'ترف بنت احمد بن العمري',
+          'دارين بنت مطلق بن المقاطي',
+          'ديالا بنت عبدالرحمن بن الدوسري',
+          'رفيف بنت عامر بن الصفياني',
+          'ريتال بنت محمد بن الحربي',
+          'ريم بنت محمد بن القصيمي',
+          'سارة بنت جاسر بن العتيبي',
+          'سجى بنت محمد بن الحربي',
+          'سديم بنت مشعل بن الحارثي',
+          'عهد بنت فالح بن القحطاني',
+          'كيان بنت عبدالرحمن بن المزيعل',
+          'مهره بنت متعب بن الصفياني',
+          'نورة بنت باسل بن العنزي',
+          'نورة بنت عجب بن القحطاني',
+          'نوره بنت محمد بن بجير',
+          'هياء بنت سعيد بن جريس الدوسري'
+        ]
+      }
+    };
+
+    const FIREBASE_CONFIG = {
+      apiKey: 'AIzaSyBpO0EGu8E6gIIwzX2_IaQVhBEDMWoV9EM',
+      authDomain: 'hafsa---we-can-2.firebaseapp.com',
+      projectId: 'hafsa---we-can-2',
+      storageBucket: 'hafsa---we-can-2.firebasestorage.app',
+      messagingSenderId: '253168399091',
+      appId: '1:253168399091:web:085532e6742aecd38a3d86',
+      measurementId: 'G-T452QV7V5F'
+    };
+
+    const APP_ID = 'hafsa-wecan2-1448';
+    const CLOUD_COLLECTION_PATH = ['artifacts', APP_ID, 'public', 'data', 'students'];
+
+    let cloudState = { enabled: false, db: null, auth: null, user: null, docRefFn: null, setDocFn: null, deleteDocFn: null };
+
+    const UNITS = {
+      unit2: {
+        id: 'unit2', badge: 'Unit 2', titleAr: 'الوحدة الثانية', subtitleEn: 'My Things / My Family & Feelings',
+        themeClass: 'from-sky-400 to-blue-600', emoji: '🧸',
+        questions: [
+          { emoji: '🍌', q: 'What color is a banana?', options: ['Yellow', 'Blue', 'Black', 'Pink'], answer: 0 },
+          { emoji: '🚲', q: 'I have a ______. (it has 2 wheels)', options: ['Bike', 'Bed', 'Soup', 'Hat'], answer: 0 },
+          { emoji: '🐜', q: 'The opposite of "big" is:', options: ['Small', 'Tall', 'Red', 'Happy'], answer: 0 },
+          { emoji: '😄', q: 'When I am smiling, I am:', options: ['Happy', 'Sad', 'Hungry', 'Sleepy'], answer: 0 },
+          { emoji: '🤖', q: 'Which one is a toy?', options: ['Robot', 'Apple', 'Chair', 'Fish'], answer: 0 },
+          { emoji: '📖', q: 'I read a ______ at school.', options: ['Book', 'Ball', 'Shoe', 'Cup'], answer: 0 },
+          { emoji: '☁️', q: 'The color of the sky is:', options: ['Blue', 'Orange', 'Red', 'Yellow'], answer: 0 },
+          { emoji: '🙌', q: 'How many hands do you have?', options: ['Two', 'Four', 'Five', 'Ten'], answer: 0 },
+          { emoji: '🐱', q: 'A cat says:', options: ['Meow', 'Moo', 'Woof', 'Quack'], answer: 0 },
+          { emoji: '✏️', q: 'I write with a ______.', options: ['Pencil', 'Spoon', 'Sock', 'Hat'], answer: 0 }
+        ]
+      },
+      unit3: {
+        id: 'unit3', badge: 'Unit 3', titleAr: 'الوحدة الثالثة', subtitleEn: 'My Home / Days & Actions',
+        themeClass: 'from-purple-400 to-fuchsia-600', emoji: '🏠',
+        questions: [
+          { emoji: '🌅', q: 'In the morning we say:', options: ['Good morning', 'Good evening', 'Good afternoon', 'Good night'], answer: 0 },
+          { emoji: '🛏️', q: 'I sleep in my ______.', options: ['Bedroom', 'Kitchen', 'Bathroom', 'Garden'], answer: 0 },
+          { emoji: '🍳', q: 'Where do we cook food?', options: ['Kitchen', 'Bedroom', 'Living room', 'Street'], answer: 0 },
+          { emoji: '🪥', q: 'I brush my teeth in the ______.', options: ['Bathroom', 'Car', 'Park', 'Kitchen'], answer: 0 },
+          { emoji: '🌙', q: 'At night we say:', options: ['Good night', 'Good morning', 'Hello', 'Goodbye'], answer: 0 },
+          { emoji: '🐘', q: 'Which animal is very big?', options: ['Elephant', 'Ant', 'Bee', 'Mouse'], answer: 0 },
+          { emoji: '🪑', q: 'I sit on a ______.', options: ['Chair', 'Sky', 'Milk', 'Book'], answer: 0 },
+          { emoji: '📅', q: 'What day comes after Sunday?', options: ['Monday', 'Friday', 'Tuesday', 'Saturday'], answer: 0 },
+          { emoji: '🥞', q: 'We eat breakfast in the ______.', options: ['Morning', 'Night', 'Bed', 'Bath'], answer: 0 },
+          { emoji: '🚪', q: 'Open the ______ to come in!', options: ['Door', 'Water', 'Nose', 'Sun'], answer: 0 }
+        ]
+      }
+    };
+
+    const AVATAR_SKINS = [{ id: '#fde047', label: 'ذهبي' }, { id: '#fed7aa', label: 'فاتح' }, { id: '#f5cba7', label: 'حنطي' }, { id: '#d4a373', label: 'أسمر' }];
+    const AVATAR_OUTFITS = [{ id: '#0284c7', label: 'أزرق' }, { id: '#16a34a', label: 'أخضر' }, { id: '#db2777', label: 'وردي' }, { id: '#7c3aed', label: 'بنفسجي' }, { id: '#f59e0b', label: 'برتقالي' }, { id: '#ef4444', label: 'أحمر' }];
+    const AVATAR_HATS = [{ id: 'cap', label: '🧢 كاب' }, { id: 'spiky', label: '💇 سبايكي' }, { id: 'hijab', label: '🧕 حجاب' }, { id: 'crown', label: '👑 تاج' }, { id: 'headset', label: '🎧 سماعة' }, { id: 'ribbon', label: '🎀 فيونكة' }];
+    const AVATAR_FACES = [{ id: 'happy', label: '😄 سعيد' }, { id: 'cool', label: '😎 نظارات' }, { id: 'wink', label: '😉 غمزة' }, { id: 'starry', label: '🤩 نجوم' }];
+    const AVATAR_ACCS = [{ id: 'star', label: '⭐ نجمة' }, { id: 'bolt', label: '⚡ برق' }, { id: 'heart', label: '❤️ قلب' }, { id: 'pet', label: '🧊 مكعب' }];
+
+    function defaultAvatar(section) {
+      return { nickname: section === 'boys' ? 'البطل' : 'البطلة', skin: '#fed7aa', outfit: section === 'boys' ? '#0284c7' : '#db2777', hat: section === 'boys' ? 'cap' : 'hijab', face: 'happy', acc: 'star' };
+    }
+
+    function getHeroTitle(section = state.rosterSection) {
+      return section === 'girls' ? 'بطلة' : 'بطل';
+    }
+
+    function renderBlockyAvatarSVG(cfg, size = 120, mood = 'normal') {
+      const skin = cfg.skin || '#fed7aa', outfit = cfg.outfit || '#0284c7', hat = cfg.hat || 'cap', face = cfg.face || 'happy', acc = cfg.acc || 'star';
+      let hatSvg = '';
+      if (hat === 'cap') hatSvg = `<rect x="30" y="10" width="40" height="14" rx="5" fill="#1e293b" stroke="#0f172a" stroke-width="2.5"/><rect x="46" y="18" width="32" height="7" rx="3" fill="#f59e0b" stroke="#0f172a" stroke-width="2"/>`;
+      else if (hat === 'spiky') hatSvg = `<path d="M30 22 L38 8 L48 18 L56 6 L66 18 L72 12 L70 26 L30 26 Z" fill="#451a03" stroke="#0f172a" stroke-width="2"/>`;
+      else if (hat === 'hijab') hatSvg = `<rect x="24" y="12" width="52" height="46" rx="14" fill="#f472b6" stroke="#831843" stroke-width="2.5"/><rect x="33" y="21" width="34" height="31" rx="8" fill="${skin}" stroke="#0f172a" stroke-width="2"/>`;
+      else if (hat === 'crown') hatSvg = `<path d="M30 22 L34 8 L45 16 L50 5 L55 16 L66 8 L70 22 Z" fill="#fbbf24" stroke="#92400e" stroke-width="2.5"/>`;
+      else if (hat === 'headset') hatSvg = `<path d="M28 34 C28 10 72 10 72 34" fill="none" stroke="#1e293b" stroke-width="5"/><rect x="22" y="28" width="10" height="16" rx="4" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/><rect x="68" y="28" width="10" height="16" rx="4" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>`;
+      else if (hat === 'ribbon') hatSvg = `<circle cx="36" cy="18" r="7" fill="#fb7185" stroke="#0f172a" stroke-width="2"/><circle cx="64" cy="18" r="7" fill="#fb7185" stroke="#0f172a" stroke-width="2"/><circle cx="50" cy="18" r="5" fill="#fde047" stroke="#0f172a" stroke-width="2"/>`;
+
+      let faceSvg = `<circle cx="42" cy="34" r="3" fill="#0f172a"/><circle cx="58" cy="34" r="3" fill="#0f172a"/><path d="M42 42 Q50 50 58 42" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>`;
+      if (face === 'cool') faceSvg = `<rect x="35" y="30" width="13" height="8" rx="2" fill="#0f172a"/><rect x="52" y="30" width="13" height="8" rx="2" fill="#0f172a"/><path d="M43 44 Q50 49 57 44" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>`;
+      else if (face === 'wink') faceSvg = `<circle cx="42" cy="34" r="3" fill="#0f172a"/><path d="M54 34 Q58 30 62 34" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/><path d="M43 43 Q50 50 57 43" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>`;
+      else if (face === 'starry') faceSvg = `<text x="36" y="38" font-size="11">⭐</text><text x="53" y="38" font-size="11">⭐</text><path d="M42 43 Q50 51 58 43" fill="#fff" stroke="#0f172a" stroke-width="2"/>`;
+      if (mood === 'oops') faceSvg = `<circle cx="42" cy="34" r="3" fill="#0f172a"/><circle cx="58" cy="34" r="3" fill="#0f172a"/><circle cx="50" cy="45" r="3.5" fill="none" stroke="#0f172a" stroke-width="2.2"/>`;
+
+      let accSvg = `<text x="43" y="75" font-size="14">⭐</text>`;
+      if (acc === 'bolt') accSvg = `<text x="43" y="75" font-size="14">⚡</text>`;
+      else if (acc === 'heart') accSvg = `<text x="43" y="75" font-size="14">❤️</text>`;
+      else if (acc === 'pet') accSvg = `<rect x="76" y="58" width="16" height="16" rx="4" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>`;
+
+      const headBlock = hat === 'hijab' ? '' : `<rect x="31" y="20" width="38" height="33" rx="8" fill="${skin}" stroke="#0f172a" stroke-width="2.8"/>`;
+      return `<svg width="${size}" height="${size}" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <rect x="34" y="81" width="13" height="14" rx="3" fill="#1e293b" stroke="#0f172a" stroke-width="2.2"/>
+        <rect x="53" y="81" width="13" height="14" rx="3" fill="#1e293b" stroke="#0f172a" stroke-width="2.2"/>
+        <rect x="17" y="55" width="12" height="24" rx="4" fill="${outfit}" stroke="#0f172a" stroke-width="2.5"/>
+        <rect x="71" y="55" width="12" height="24" rx="4" fill="${outfit}" stroke="#0f172a" stroke-width="2.5"/>
+        <rect x="30" y="54" width="40" height="28" rx="6" fill="${outfit}" stroke="#0f172a" stroke-width="2.8"/>
+        ${headBlock}${hatSvg}${faceSvg}${accSvg}
+      </svg>`;
+    }
+
+    let soundEnabled = true, audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx && (window.AudioContext || window.webkitAudioContext)) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+      return audioCtx;
+    }
+    function playTone(freq, duration, type = 'triangle', gainVal = 0.16, delay = 0) {
+      if (!soundEnabled) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      try {
+        const osc = ctx.createOscillator(), gain = ctx.createGain();
+        osc.type = type; osc.frequency.setValueAtTime(freq, ctx.currentTime + delay);
+        gain.gain.setValueAtTime(gainVal, ctx.currentTime + delay);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + delay + duration);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + delay); osc.stop(ctx.currentTime + delay + duration);
+      } catch {}
+    }
+    function playCheerBurst(streak = 1) {
+      if (!soundEnabled) return;
+      const notes = streak >= 3 ? [523.25, 659.25, 783.99, 1046.5, 1318.5] : [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((n, i) => playTone(n, 0.16, 'triangle', 0.18, i * 0.065));
+      playTone(1567.98, 0.25, 'sine', 0.1, notes.length * 0.065);
+    }
+    function playSound(kind, streak = 1) {
+      if (!soundEnabled) return;
+      if (kind === 'click') playTone(480, 0.06, 'sine', 0.11);
+      else if (kind === 'correct') {
+        if (streak >= 2) playCheerBurst(streak);
+        else { playTone(523.25, 0.12, 'triangle', 0.18, 0); playTone(659.25, 0.14, 'triangle', 0.18, 0.08); playTone(783.99, 0.22, 'triangle', 0.18, 0.16); }
+      }
+      else if (kind === 'wrong') { playTone(260, 0.12, 'sawtooth', 0.09, 0); playTone(210, 0.18, 'sawtooth', 0.08, 0.1); playTone(320, 0.14, 'triangle', 0.09, 0.22); }
+      else if (kind === 'start') { [440, 554.37, 659.25, 880].forEach((n, i) => playTone(n, 0.14, 'square', 0.09, i * 0.09)); }
+      else if (kind === 'win') {
+        [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5, 1318.5].forEach((n, i) => playTone(n, 0.2, 'triangle', 0.2, i * 0.095));
+      }
+    }
+    function speakCheerPhrase(phrase) {
+      if (!soundEnabled || !('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(phrase);
+        u.lang = 'ar-SA';
+        u.rate = 1.08;
+        u.pitch = 1.18;
+        window.speechSynthesis.speak(u);
+      } catch {}
+    }
+    function triggerCheerSample() {
+      const hero = document.getElementById('lobbyHeroName')?.textContent || (state.rosterSection === 'girls' ? 'البطلة' : 'البطل');
+      const title = getHeroTitle(state.rosterSection);
+      const cheers = state.rosterSection === 'girls'
+        ? [
+            `كفو يا ${title} ${hero}! يلا نكسر الرقم القياسي!`,
+            `بطلات حفصة قدها! حماااس!`,
+            `ممتازة يا ${title} ${hero}! نجمتك تنتظرك!`
+          ]
+        : [
+            `كفو يا ${title} ${hero}! يلا نكسر الرقم القياسي!`,
+            `أبطال حفصة قدها! حماااس!`,
+            `ممتاز يا ${title} ${hero}! نجمتك تنتظرك!`
+          ];
+      const msg = cheers[Math.floor(Math.random() * cheers.length)];
+      playCheerBurst(3);
+      launchConfetti();
+      spawnFloatingText(state.rosterSection === 'girls' ? '📣 يلا يا بطلات!' : '📣 يلا يا أبطال!', '#4ade80');
+      showToast(msg);
+      speakCheerPhrase(msg);
+    }
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundIcon').textContent = soundEnabled ? '🔊' : '🔇';
+      document.getElementById('soundText').textContent = soundEnabled ? 'الأصوات' : 'مكتوم';
+      if (soundEnabled) { playCheerBurst(2); showToast('تم تفعيل أصوات التشجيع 🔊'); }
+    }
+    function speakCurrentQuestion() {
+      const unit = UNITS[state.activeUnitId]; if (!unit) return;
+      const q = unit.questions[state.qIndex];
+      if (!('speechSynthesis' in window)) return showToast('المتصفح لا يدعم النطق الصوتي.');
+      try { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(q.q.replace(/______/g, 'blank')); u.lang = 'en-US'; u.rate = 0.88; window.speechSynthesis.speak(u); } catch {}
+    }
+
+    let state = {
+      view: 'play', rosterSection: 'boys', teacherClass: 'boys', teacherUnlocked: false,
+      selectedStudent: ROSTERS.boys.students[0], students: {}, avatarDraft: null,
+      activeUnitId: null, qIndex: 0, liveScore: 0, streak: 0, answeredCurrent: false,
+      timerStartMs: 0, timerInterval: null, elapsedMs: 0
+    };
+
+    function getTeacherPin() {
+      try { return localStorage.getItem(TEACHER_PIN_KEY) || DEFAULT_TEACHER_PIN; } catch { return DEFAULT_TEACHER_PIN; }
+    }
+    function setTeacherPin(newPin) { try { localStorage.setItem(TEACHER_PIN_KEY, newPin); } catch {} }
+
+    function sKey(section, name) { return `${section}::${name}`; }
+    function getStudentData(section, name) {
+      const k = sKey(section, name);
+      if (!state.students[k]) state.students[k] = { section, name, avatar: defaultAvatar(section), coins: 0, xp: 0, units: {}, updatedAt: null };
+      return state.students[k];
+    }
+
+    function loadData() {
+      try { const raw = localStorage.getItem(STORAGE_KEY); if (raw) { const p = JSON.parse(raw); if (p && typeof p === 'object') state.students = p; } } catch {}
+    }
+    function saveData() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.students)); } catch {}
+      syncAllStudentsToCloud();
+    }
+
+    async function syncStudentToCloud(key, record) {
+      if (!cloudState.enabled || !cloudState.user || !record) return;
+      try {
+        const ref = cloudState.docRefFn(cloudState.db, ...CLOUD_COLLECTION_PATH, encodeURIComponent(key));
+        await cloudState.setDocFn(ref, { key, section: record.section, name: record.name, avatar: record.avatar || defaultAvatar(record.section), coins: Number(record.coins || 0), xp: Number(record.xp || 0), units: record.units || {}, updatedAt: record.updatedAt || new Date().toISOString(), uid: cloudState.user.uid }, { merge: true });
+      } catch {}
+    }
+    async function syncAllStudentsToCloud() {
+      if (!cloudState.enabled || !cloudState.user) return;
+      await Promise.all(Object.entries(state.students || {}).map(([k, r]) => syncStudentToCloud(k, r)));
+    }
+    async function clearCloudStudents() {
+      if (!cloudState.enabled || !cloudState.user) return;
+      await Promise.all(Object.keys(state.students || {}).map(async (k) => {
+        try { await cloudState.deleteDocFn(cloudState.docRefFn(cloudState.db, ...CLOUD_COLLECTION_PATH, encodeURIComponent(k))); } catch {}
+      }));
+    }
+
+    async function initCloudSync() {
+      try {
+        const [{ initializeApp }, { getAuth, signInAnonymously, onAuthStateChanged }, { getFirestore, collection, doc, setDoc, deleteDoc, onSnapshot }] = await Promise.all([
+          import('https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js'),
+          import('https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js'),
+          import('https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js')
+        ]);
+        const app = initializeApp(FIREBASE_CONFIG);
+        const auth = getAuth(app), db = getFirestore(app);
+        cloudState = { enabled: false, db, auth, user: null, docRefFn: doc, setDocFn: setDoc, deleteDocFn: deleteDoc };
+        await signInAnonymously(auth);
+        cloudState.user = auth.currentUser; cloudState.enabled = Boolean(cloudState.user);
+        onAuthStateChanged(auth, (u) => { cloudState.user = u || null; cloudState.enabled = Boolean(u); });
+        onSnapshot(collection(db, ...CLOUD_COLLECTION_PATH), (snapshot) => {
+          const merged = { ...state.students };
+          snapshot.forEach((snap) => {
+            const d = snap.data(), k = d.key || decodeURIComponent(snap.id);
+            if (!d || !d.section || !d.name) return;
+            const localRec = merged[k];
+            const ct = d.updatedAt ? Date.parse(d.updatedAt) : 0, lt = localRec && localRec.updatedAt ? Date.parse(localRec.updatedAt) : 0;
+            if (!localRec || ct >= lt) merged[k] = { section: d.section, name: d.name, avatar: d.avatar || defaultAvatar(d.section), coins: Math.max(Number(d.coins || 0), Number(localRec?.coins || 0)), xp: Math.max(Number(d.xp || 0), Number(localRec?.xp || 0)), units: d.units || localRec?.units || {}, updatedAt: d.updatedAt || localRec?.updatedAt || new Date().toISOString() };
+          });
+          state.students = merged;
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.students)); } catch {}
+          updateClassBattleStats();
+          if (state.view === 'leaderboard') renderLeaderboard();
+          if (state.view === 'teacher' && state.teacherUnlocked) renderTeacherDashboard();
+          if (state.view === 'play' && document.getElementById('quizArena').classList.contains('hidden')) renderLobby();
+        });
+        await syncAllStudentsToCloud();
+      } catch {}
+    }
+
+    function openTeacherPinModal() { document.getElementById('teacherPinInput').value = ''; document.getElementById('teacherPinError').classList.add('hidden'); document.getElementById('teacherPinModal').classList.remove('hidden'); setTimeout(() => document.getElementById('teacherPinInput').focus(), 80); }
+    function closeTeacherPinModal() { document.getElementById('teacherPinModal').classList.add('hidden'); }
+    function verifyTeacherPin() {
+      const entered = (document.getElementById('teacherPinInput').value || '').trim();
+      if (entered === getTeacherPin()) { state.teacherUnlocked = true; playSound('win'); closeTeacherPinModal(); showViewDirect('teacher'); showToast('أهلاً بكِ يا أستاذة شذى!'); }
+      else { playSound('wrong'); const err = document.getElementById('teacherPinError'); err.classList.remove('hidden'); const inp = document.getElementById('teacherPinInput'); inp.value = ''; inp.classList.remove('animate-shake'); void inp.offsetWidth; inp.classList.add('animate-shake'); inp.focus(); }
+    }
+    function lockTeacherDashboard() { state.teacherUnlocked = false; playSound('click'); showViewDirect('play'); showToast('تم قفل لوحة المعلمة 🔒'); }
+    function openPinSettingsModal() { document.getElementById('newPinInput').value = ''; document.getElementById('changePinError').classList.add('hidden'); document.getElementById('changePinModal').classList.remove('hidden'); setTimeout(() => document.getElementById('newPinInput').focus(), 80); }
+    function closePinSettingsModal() { document.getElementById('changePinModal').classList.add('hidden'); }
+    function saveNewTeacherPin() {
+      const v = (document.getElementById('newPinInput').value || '').trim(), err = document.getElementById('changePinError');
+      if (v.length < 4) { err.textContent = 'الرقم السري يجب أن يكون 4 أرقام أو أحرف على الأقل.'; err.classList.remove('hidden'); playSound('wrong'); return; }
+      setTeacherPin(v); playSound('correct', 2); closePinSettingsModal(); showToast('تم تحديث الرقم السري! 🔑');
+    }
+
+    function showToast(msg) { const el = document.getElementById('toastBanner'); document.getElementById('toastText').textContent = msg; el.classList.remove('hidden'); clearTimeout(window._toastT); window._toastT = setTimeout(() => el.classList.add('hidden'), 3200); }
+    function hideToast() { document.getElementById('toastBanner').classList.add('hidden'); }
+    function spawnFloatingText(text, color = '#fbbf24') { const el = document.createElement('div'); el.className = 'floating-xp'; el.textContent = text; el.style.color = color; el.style.left = '50%'; el.style.top = '45%'; document.body.appendChild(el); setTimeout(() => el.remove(), 1000); }
+    function launchConfetti() {
+      const colors = ['#facc15', '#22c55e', '#38bdf8', '#f472b6', '#a78bfa', '#fb923c'];
+      for (let i = 0; i < 42; i++) { const c = document.createElement('div'); c.className = 'confetti-piece'; c.style.left = Math.random() * 100 + 'vw'; c.style.background = colors[i % colors.length]; c.style.animationDuration = (1.6 + Math.random() * 1.4) + 's'; document.body.appendChild(c); setTimeout(() => c.remove(), 3400); }
+    }
+    function formatTimeMs(ms) { if (ms == null || isNaN(ms)) return '--'; const t = Math.floor(ms / 100), tenths = t % 10, s = Math.floor(t / 10), secs = s % 60, mins = Math.floor(s / 60); return `${String(mins).padStart(2,'0')}:${String(secs).padStart(2,'0')}.${tenths}`; }
+    function getTotalStars(data) { return Object.values(data.units || {}).reduce((a, u) => a + (u.stars || 0), 0); }
+    function escapeHtml(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+    function switchView(view) { playSound('click'); if (view === 'teacher' && !state.teacherUnlocked) return openTeacherPinModal(); showViewDirect(view); }
+    function showViewDirect(view) {
+      if (view !== 'play') stopTimer();
+      state.view = view;
+      ['viewPlay', 'viewAvatar', 'viewLeaderboard', 'viewTeacher'].forEach(id => document.getElementById(id).classList.add('hidden'));
+      document.getElementById({ play: 'viewPlay', avatar: 'viewAvatar', leaderboard: 'viewLeaderboard', teacher: 'viewTeacher' }[view]).classList.remove('hidden');
+      if (view === 'play') renderLobby();
+      else if (view === 'avatar') openAvatarCreator();
+      else if (view === 'leaderboard') renderLeaderboard();
+      else if (view === 'teacher') renderTeacherDashboard();
+    }
+
+    function selectRosterSection(section) {
+      playSound('click'); state.rosterSection = section;
+      const isBoys = section === 'boys';
+      document.getElementById('btnClassBoys').className = `rbx-btn ${isBoys ? 'rbx-btn-blue' : 'rbx-btn-white'} p-3.5 rounded-2xl text-right flex items-center justify-between gap-3`;
+      document.getElementById('btnClassGirls').className = `rbx-btn ${!isBoys ? 'rbx-btn-pink' : 'rbx-btn-white'} p-3.5 rounded-2xl text-right flex items-center justify-between gap-3`;
+      document.getElementById('checkBoys').className = `w-7 h-7 rounded-full ${isBoys ? 'bg-white text-sky-700' : 'border-2 border-slate-300 text-transparent'} font-black flex items-center justify-center text-sm`;
+      document.getElementById('checkGirls').className = `w-7 h-7 rounded-full ${!isBoys ? 'bg-white text-pink-700' : 'border-2 border-slate-300 text-transparent'} font-black flex items-center justify-center text-sm`;
+      const lbl = document.getElementById('selectedSectionLabel'); lbl.textContent = ROSTERS[section].label; lbl.className = isBoys ? 'text-sky-700' : 'text-pink-700';
+      const sel = document.getElementById('studentSelect'), list = ROSTERS[section].students;
+      sel.innerHTML = list.map((n, i) => `<option value="${escapeHtml(n)}">${i + 1}. ${escapeHtml(n)}</option>`).join('');
+      state.selectedStudent = list[0]; sel.value = state.selectedStudent;
+      renderLobby();
+    }
+    function onStudentSelected(name) { playSound('click'); state.selectedStudent = name; renderLobby(); }
+
+    function renderLobby() {
+      const data = getStudentData(state.rosterSection, state.selectedStudent);
+      const fallbackHero = state.rosterSection === 'girls' ? 'البطلة' : 'البطل';
+      document.getElementById('lobbyAvatarPreview').innerHTML = renderBlockyAvatarSVG(data.avatar, 110);
+      document.getElementById('lobbyHeroName').textContent = data.avatar.nickname || fallbackHero;
+      document.getElementById('lobbyCoins').textContent = data.coins;
+      document.getElementById('lobbyTotalStars').textContent = getTotalStars(data);
+      updateClassBattleStats();
+
+      document.getElementById('unitsGrid').innerHTML = Object.values(UNITS).map(unit => {
+        const uRec = data.units[unit.id], stars = uRec ? uRec.stars : 0;
+        return `<div class="rbx-card overflow-hidden flex flex-col">
+          <div class="bg-gradient-to-l ${unit.themeClass} text-white p-5 border-b-3 border-slate-900 flex items-center justify-between">
+            <div><span class="inline-block px-2.5 py-0.5 rounded-lg bg-slate-900/30 text-xs font-black ltr-en mb-1" dir="ltr">${unit.badge}</span><h3 class="text-2xl font-black">${unit.titleAr}</h3><p class="text-xs sm:text-sm font-bold text-white/90 ltr-en" dir="ltr">${unit.subtitleEn}</p></div>
+            <div class="text-5xl">${unit.emoji}</div>
+          </div>
+          <div class="p-5 space-y-4 flex-1 flex flex-col justify-between">
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="bg-slate-50 border-2 border-slate-200 rounded-xl p-2"><div class="text-[11px] font-bold text-slate-500">أفضل درجة</div><div class="font-black text-emerald-700 text-sm mt-0.5">${uRec ? `${uRec.bestScore}/10` : 'لم تُلعب'}</div></div>
+              <div class="bg-slate-50 border-2 border-slate-200 rounded-xl p-2"><div class="text-[11px] font-bold text-slate-500">أسرع زمن</div><div class="font-black text-sky-700 text-sm mt-0.5 ltr-en" dir="ltr">${uRec ? formatTimeMs(uRec.bestTimeMs) : '--'}</div></div>
+              <div class="bg-slate-50 border-2 border-slate-200 rounded-xl p-2"><div class="text-[11px] font-bold text-slate-500">النجوم</div><div class="text-sm mt-0.5">${'⭐'.repeat(stars) + '☆'.repeat(3 - stars)}</div></div>
+            </div>
+            <button type="button" onclick="startUnit('${unit.id}')" class="w-full rbx-btn rbx-btn-green py-3 rounded-2xl font-black text-base flex items-center justify-center gap-2"><span>🚀</span><span>${uRec ? 'إعادة التحدي وتحطيم الزمن' : 'ابدأ المرحلة (10 أسئلة)'}</span></button>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function startUnit(unitId) {
+      playSound('start');
+      Object.assign(state, { activeUnitId: unitId, qIndex: 0, liveScore: 0, streak: 0, answeredCurrent: false, elapsedMs: 0 });
+      document.getElementById('lobbyPanel').classList.add('hidden');
+      document.getElementById('victoryCard').classList.add('hidden');
+      document.getElementById('quizArena').classList.remove('hidden');
+      const data = getStudentData(state.rosterSection, state.selectedStudent);
+      const fallbackHero = state.rosterSection === 'girls' ? 'البطلة' : 'البطل';
+      document.getElementById('arenaAvatar').innerHTML = renderBlockyAvatarSVG(data.avatar, 48);
+      document.getElementById('arenaHeroName').textContent = data.avatar.nickname || fallbackHero;
+      document.getElementById('arenaUnitBadge').textContent = UNITS[unitId].badge;
+      speakCheerPhrase(`انطلق يا ${getHeroTitle(state.rosterSection)}!`);
+      startTimer(); renderQuestion();
+    }
+    function startTimer() { stopTimer(); state.timerStartMs = Date.now(); document.getElementById('liveTimer').textContent = '00:00.0'; state.timerInterval = setInterval(() => { state.elapsedMs = Date.now() - state.timerStartMs; document.getElementById('liveTimer').textContent = formatTimeMs(state.elapsedMs); }, 100); }
+    function stopTimer() { if (state.timerInterval) { clearInterval(state.timerInterval); state.timerInterval = null; } }
+    function quitQuizToLobby() { stopTimer(); playSound('click'); document.getElementById('quizArena').classList.add('hidden'); document.getElementById('victoryCard').classList.add('hidden'); document.getElementById('lobbyPanel').classList.remove('hidden'); renderLobby(); }
+    function replayCurrentUnit() { if (state.activeUnitId) startUnit(state.activeUnitId); }
+
+    function renderQuestion() {
+      const unit = UNITS[state.activeUnitId], q = unit.questions[state.qIndex];
+      state.answeredCurrent = false;
+      document.getElementById('arenaProgressText').textContent = `سؤال ${state.qIndex + 1} من ${unit.questions.length}`;
+      document.getElementById('arenaLiveScore').textContent = state.liveScore;
+      document.getElementById('arenaProgressBar').style.width = `${((state.qIndex + 1) / unit.questions.length) * 100}%`;
+      const sb = document.getElementById('streakBadge');
+      if (state.streak >= 2) { sb.classList.remove('hidden'); document.getElementById('streakCount').textContent = state.streak; } else sb.classList.add('hidden');
+      document.getElementById('questionEmoji').textContent = q.emoji;
+      document.getElementById('questionTextEn').textContent = q.q;
+      document.getElementById('feedbackBox').classList.add('hidden');
+      const grid = document.getElementById('optionsGrid'); grid.innerHTML = '';
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button'); btn.type = 'button';
+        btn.className = 'rbx-btn rbx-btn-white ltr-en py-4 px-5 rounded-2xl text-xl font-bold text-slate-900 text-center';
+        btn.setAttribute('dir', 'ltr'); btn.textContent = opt; btn.onclick = () => selectAnswer(idx);
+        grid.appendChild(btn);
+      });
+    }
+
+    function selectAnswer(idx) {
+      if (state.answeredCurrent) return;
+      state.answeredCurrent = true;
+      const unit = UNITS[state.activeUnitId], q = unit.questions[state.qIndex], isCorrect = idx === q.answer;
+      const buttons = document.getElementById('optionsGrid').querySelectorAll('button');
+      buttons.forEach((b, i) => {
+        b.disabled = true;
+        if (i === q.answer) b.className = 'rbx-btn rbx-btn-green ltr-en py-4 px-5 rounded-2xl text-xl font-bold text-center';
+        else if (i === idx && !isCorrect) b.className = 'rbx-btn ltr-en py-4 px-5 rounded-2xl text-xl font-bold text-center bg-rose-500 text-white border-rose-900';
+        else b.className = 'rbx-btn ltr-en py-4 px-5 rounded-2xl text-xl font-bold text-center bg-slate-100 text-slate-400 border-slate-300 shadow-none';
+      });
+      const fb = document.getElementById('feedbackBox'), fbTitle = document.getElementById('feedbackTitle'), fbDetail = document.getElementById('feedbackDetailEn');
+      fb.classList.remove('hidden');
+      const isGirl = state.rosterSection === 'girls';
+      if (isCorrect) {
+        state.liveScore++; state.streak++; playSound('correct', state.streak);
+        spawnFloatingText(state.streak >= 2 ? `🔥 +${10 + state.streak * 2} XP` : '+10 XP  +5 🪙', '#fbbf24');
+        fb.className = 'max-w-2xl mx-auto mt-6 p-4 rounded-2xl border-3 border-emerald-600 bg-emerald-50 text-right animate-pop';
+        fbTitle.className = 'font-black text-lg text-emerald-900';
+        fbTitle.textContent = state.streak >= 3 ? `🔥 ${isGirl ? 'وحشة' : 'وحش'}! ${state.streak} إجابات متتالية!` : (isGirl ? 'أحسنتِ! إجابة صحيحة ⭐' : 'أحسنت! إجابة صحيحة ⭐');
+        fbDetail.className = 'ltr-en text-sm font-bold mt-0.5 text-emerald-800'; fbDetail.textContent = `Answer: ${q.options[q.answer]}`;
+        if (state.streak >= 3) speakCheerPhrase(isGirl ? 'يا سلام عليكِ! سلسلة نار!' : 'يا سلام عليك! سلسلة نار!');
+      } else {
+        state.streak = 0; playSound('wrong');
+        fb.className = 'max-w-2xl mx-auto mt-6 p-4 rounded-2xl border-3 border-amber-500 bg-amber-50 text-right animate-pop';
+        fbTitle.className = 'font-black text-lg text-amber-950'; fbTitle.textContent = 'محاولة رائعة! تعلّم الإجابة الصحيحة 💡';
+        fbDetail.className = 'ltr-en text-sm font-bold mt-0.5 text-amber-900'; fbDetail.textContent = `Correct Answer: ${q.options[q.answer]}`;
+        speakCheerPhrase('ولا يهمك، اللي بعدها أسهل!');
+      }
+      document.getElementById('arenaLiveScore').textContent = state.liveScore;
+      document.getElementById('nextQuestionBtn').textContent = state.qIndex < unit.questions.length - 1 ? 'السؤال التالي ←' : 'إنهاء السباق 🏆';
+    }
+
+    function goNextQuestion() { playSound('click'); const unit = UNITS[state.activeUnitId]; if (state.qIndex < unit.questions.length - 1) { state.qIndex++; renderQuestion(); } else finishUnit(); }
+
+    function finishUnit() {
+      stopTimer();
+      const finalMs = state.elapsedMs, score = state.liveScore, unitId = state.activeUnitId;
+      const stars = score >= 9 ? 3 : score >= 6 ? 2 : score >= 1 ? 1 : 0;
+      const coinsEarned = score * 5 + stars * 10, xpEarned = score * 12 + (score === 10 ? 30 : 0);
+      const data = getStudentData(state.rosterSection, state.selectedStudent), prev = data.units[unitId];
+      let isNewRecord = false;
+      if (!prev || score > prev.bestScore || (score === prev.bestScore && finalMs < prev.bestTimeMs)) {
+        isNewRecord = true; data.units[unitId] = { bestScore: score, bestTimeMs: finalMs, stars, attempts: prev ? prev.attempts + 1 : 1 };
+      } else data.units[unitId].attempts = prev.attempts + 1;
+      data.coins += coinsEarned; data.xp += xpEarned; data.updatedAt = new Date().toISOString(); saveData();
+      playSound('win'); launchConfetti();
+      const title = getHeroTitle(state.rosterSection);
+      const fallbackHero = state.rosterSection === 'girls' ? 'البطلة' : 'البطل';
+      speakCheerPhrase(`ألف مبروك يا ${title}! جبت ${score} من 10!`);
+      document.getElementById('quizArena').classList.add('hidden');
+      document.getElementById('victoryCard').classList.remove('hidden');
+      document.getElementById('victoryHeading').textContent = state.rosterSection === 'girls'
+        ? '🎉 رائعة يا بطلة! أنهيتِ المرحلة!'
+        : '🎉 رائع يا بطل! أنهيت المرحلة!';
+      document.getElementById('victoryAvatar').innerHTML = renderBlockyAvatarSVG(data.avatar, 120);
+      document.getElementById('victorySubtitle').textContent = `${data.avatar.nickname || fallbackHero} (${data.name}) • ${UNITS[unitId].titleAr}`;
+      document.getElementById('victoryStars').textContent = '⭐'.repeat(stars) + '☆'.repeat(3 - stars);
+      document.getElementById('vicScore').textContent = `${score}/10`; document.getElementById('vicTime').textContent = formatTimeMs(finalMs);
+      document.getElementById('vicCoins').textContent = `+${coinsEarned}`; document.getElementById('vicXP').textContent = `+${xpEarned}`;
+      document.getElementById('vicNewRecordBadge').classList.toggle('hidden', !isNewRecord);
+    }
+
+    function openAvatarCreator() { const data = getStudentData(state.rosterSection, state.selectedStudent); state.avatarDraft = { ...data.avatar }; document.getElementById('avatarOwnerLabel').textContent = `${data.name} (${ROSTERS[data.section].short})`; document.getElementById('heroNicknameInput').value = state.avatarDraft.nickname || ''; renderCreatorControls(); renderCreatorPreview(); }
+    function updateAvatarDraft(field, value) { if (!state.avatarDraft) return; state.avatarDraft[field] = value; if (field !== 'nickname') playSound('click'); renderCreatorPreview(); if (field !== 'nickname') renderCreatorControls(); }
+    function renderCreatorPreview() { const fallbackHero = state.rosterSection === 'girls' ? 'البطلة' : 'البطل'; document.getElementById('creatorAvatarPreview').innerHTML = renderBlockyAvatarSVG(state.avatarDraft, 175); document.getElementById('creatorNamePreview').textContent = state.avatarDraft.nickname.trim() || fallbackHero; }
+    function renderCreatorControls() {
+      const d = state.avatarDraft;
+      document.getElementById('skinOptions').innerHTML = AVATAR_SKINS.map(s => `<button type="button" onclick="updateAvatarDraft('skin','${s.id}')" class="w-12 h-12 rounded-2xl border-3 ${d.skin === s.id ? 'border-slate-900 scale-110' : 'border-slate-300'}" style="background:${s.id}"></button>`).join('');
+      document.getElementById('outfitOptions').innerHTML = AVATAR_OUTFITS.map(o => `<button type="button" onclick="updateAvatarDraft('outfit','${o.id}')" class="w-12 h-12 rounded-2xl border-3 ${d.outfit === o.id ? 'border-slate-900 scale-110' : 'border-slate-300'}" style="background:${o.id}"></button>`).join('');
+      document.getElementById('hatOptions').innerHTML = AVATAR_HATS.map(h => `<button type="button" onclick="updateAvatarDraft('hat','${h.id}')" class="rbx-btn ${d.hat === h.id ? 'rbx-btn-purple' : 'rbx-btn-white'} py-2 px-3 rounded-xl text-xs font-black">${h.label}</button>`).join('');
+      document.getElementById('faceOptions').innerHTML = AVATAR_FACES.map(f => `<button type="button" onclick="updateAvatarDraft('face','${f.id}')" class="rbx-btn ${d.face === f.id ? 'rbx-btn-amber' : 'rbx-btn-white'} py-2 px-3 rounded-xl text-xs font-black">${f.label}</button>`).join('');
+      document.getElementById('accOptions').innerHTML = AVATAR_ACCS.map(a => `<button type="button" onclick="updateAvatarDraft('acc','${a.id}')" class="rbx-btn ${d.acc === a.id ? 'rbx-btn-blue' : 'rbx-btn-white'} py-2 px-3 rounded-xl text-xs font-black">${a.label}</button>`).join('');
+    }
+    function saveAvatarConfig() { const data = getStudentData(state.rosterSection, state.selectedStudent); const nick = (state.avatarDraft.nickname || '').trim() || (state.rosterSection === 'boys' ? 'البطل' : 'البطلة'); data.avatar = { ...state.avatarDraft, nickname: nick }; saveData(); playSound('win'); showToast(`تم حفظ شخصية "${nick}"!`); switchView('play'); }
+
+    function computeClassStats(section) {
+      let points = 0, stars = 0, times = [];
+      ROSTERS[section].students.forEach(name => { const d = state.students[sKey(section, name)]; if (!d || !d.units) return; Object.values(d.units).forEach(u => { points += u.bestScore || 0; stars += u.stars || 0; if (u.bestTimeMs) times.push(u.bestTimeMs); }); });
+      return { points, stars, avgTime: times.length ? times.reduce((a, b) => a + b, 0) / times.length : null };
+    }
+    function updateClassBattleStats() {
+      const b = computeClassStats('boys'), g = computeClassStats('girls'), total = b.points + g.points;
+      const bPct = total ? Math.round((b.points / total) * 100) : 50, gPct = total ? 100 - bPct : 50;
+      document.getElementById('miniBoysScore').textContent = `${b.points} نقطة`; document.getElementById('miniBoysStars').textContent = `⭐ ${b.stars}`;
+      document.getElementById('miniGirlsScore').textContent = `${g.points} نقطة`; document.getElementById('miniGirlsStars').textContent = `${g.stars} ⭐`;
+      document.getElementById('miniBarBoys').style.width = `${bPct}%`; document.getElementById('miniBarGirls').style.width = `${gPct}%`;
+      const leaderText = b.points > g.points ? '👑 الصدارة لصف ثاني بنين!' : g.points > b.points ? '👑 الصدارة لصف ثاني بنات!' : '⚖️ تعادل بين الفصلين!';
+      document.getElementById('miniBattleLeader').textContent = leaderText;
+      document.getElementById('battleBoysPoints').textContent = b.points; document.getElementById('battleBoysStars').textContent = `⭐ ${b.stars} نجمة`; document.getElementById('battleBoysAvgTime').textContent = formatTimeMs(b.avgTime);
+      document.getElementById('battleGirlsPoints').textContent = g.points; document.getElementById('battleGirlsStars').textContent = `⭐ ${g.stars} نجمة`; document.getElementById('battleGirlsAvgTime').textContent = formatTimeMs(g.avgTime);
+      document.getElementById('bigBarBoys').style.width = `${bPct}%`; document.getElementById('bigBarBoys').textContent = `${bPct}%`;
+      document.getElementById('bigBarGirls').style.width = `${gPct}%`; document.getElementById('bigBarGirls').textContent = `${gPct}%`;
+      document.getElementById('bigBattleBadge').textContent = leaderText;
+    }
+
+    function renderLeaderboard() {
+      updateClassBattleStats();
+      const clsFilter = document.getElementById('lbFilterClass').value, unitFilter = document.getElementById('lbFilterUnit').value, entries = [];
+      ['boys', 'girls'].forEach(section => {
+        if (clsFilter !== 'all' && clsFilter !== section) return;
+        ROSTERS[section].students.forEach(name => {
+          const d = state.students[sKey(section, name)]; if (!d || !d.units) return;
+          let score = 0, timeMs = 0, played = false;
+          if (unitFilter === 'total') ['unit2', 'unit3'].forEach(uid => { if (d.units[uid]) { score += d.units[uid].bestScore; timeMs += d.units[uid].bestTimeMs; played = true; } });
+          else if (d.units[unitFilter]) { score = d.units[unitFilter].bestScore; timeMs = d.units[unitFilter].bestTimeMs; played = true; }
+          if (played) entries.push({ section, name, avatar: d.avatar, score, timeMs });
+        });
+      });
+      entries.sort((a, b) => b.score !== a.score ? b.score - a.score : a.timeMs - b.timeMs);
+      const listEl = document.getElementById('leaderboardList');
+      if (!entries.length) { listEl.innerHTML = `<div class="text-center py-10 text-slate-500 font-black bg-slate-50 rounded-2xl border-2 border-dashed border-slate-300">لا توجد نتائج مسجلة بعد! 🚀</div>`; return; }
+      const maxPts = unitFilter === 'total' ? 20 : 10;
+      listEl.innerHTML = entries.map((e, i) => {
+        const fallbackHero = e.section === 'girls' ? 'البطلة' : 'البطل';
+        return `<div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl border-3 bg-white border-slate-200">
+          <div class="flex items-center gap-3 min-w-0"><div class="w-10 text-center text-2xl font-black">${i===0?'🥇':i===1?'🥈':i===2?'🥉':`#${i+1}`}</div><div class="w-12 h-12 shrink-0">${renderBlockyAvatarSVG(e.avatar, 48)}</div><div class="min-w-0"><div class="font-black text-slate-900 truncate">${escapeHtml(e.avatar.nickname || fallbackHero)}</div><div class="text-xs font-bold text-slate-500 truncate">${escapeHtml(e.name)}</div></div></div>
+          <div class="text-left shrink-0"><div class="text-lg font-black text-emerald-700">${e.score}/${maxPts}</div><div class="text-xs font-black text-sky-700 ltr-en" dir="ltr">⏱️ ${formatTimeMs(e.timeMs)}</div></div>
+        </div>`;
+      }).join('');
+    }
+
+    function setTeacherClass(section) { playSound('click'); state.teacherClass = section; document.getElementById('tTabBoys').className = `rbx-btn ${section==='boys'?'rbx-btn-blue':'rbx-btn-white'} px-4 py-2 rounded-xl text-sm font-black`; document.getElementById('tTabGirls').className = `rbx-btn ${section==='girls'?'rbx-btn-pink':'rbx-btn-white'} px-4 py-2 rounded-xl text-sm font-black`; renderTeacherDashboard(); }
+    function renderTeacherDashboard() {
+      const section = state.teacherClass, statusFilter = document.getElementById('tStatusFilter').value, q = (document.getElementById('tSearchInput').value || '').trim(), names = ROSTERS[section].students;
+      let activeCount = 0, totalStars = 0, scoreSum = 0, unitCount = 0;
+      const rows = names.map(name => { const d = getStudentData(section, name), u2 = d.units.unit2, u3 = d.units.unit3, hasAny = Boolean(u2 || u3); if (hasAny) activeCount++; if (u2) { totalStars += u2.stars; scoreSum += u2.bestScore; unitCount++; } if (u3) { totalStars += u3.stars; scoreSum += u3.bestScore; unitCount++; } return { d, u2, u3, hasAny }; });
+      document.getElementById('kpiTotal').textContent = names.length; document.getElementById('kpiActive').textContent = activeCount; document.getElementById('kpiStars').textContent = totalStars; document.getElementById('kpiAvg').textContent = unitCount ? `${(scoreSum/unitCount).toFixed(1)}/10` : '0/10';
+      const filtered = rows.filter(r => (!q || r.d.name.includes(q) || (r.d.avatar.nickname || '').includes(q)) && (statusFilter === 'all' || (statusFilter === 'done' ? r.hasAny : !r.hasAny)));
+      const tbody = document.getElementById('teacherTableBody');
+      if (!filtered.length) { tbody.innerHTML = `<tr><td colspan="7" class="py-8 text-center text-slate-500 font-bold">لا توجد نتائج مطابقة.</td></tr>`; return; }
+      const fmtU = u => u ? `<span class="font-black text-emerald-700">${u.bestScore}/10</span> <span class="text-xs text-sky-700 ltr-en" dir="ltr">(${formatTimeMs(u.bestTimeMs)})</span>` : '<span class="text-slate-400">--</span>';
+      const fallbackHero = section === 'girls' ? 'البطلة' : 'البطل';
+      tbody.innerHTML = filtered.map((r, i) => `<tr class="hover:bg-slate-50"><td class="py-3 px-3 font-black text-slate-500">${i+1}</td><td class="py-3 px-3"><div class="font-black text-slate-900">${escapeHtml(r.d.name)}</div><div class="text-xs font-bold text-purple-700">${escapeHtml(fallbackHero)}: ${escapeHtml(r.d.avatar.nickname||fallbackHero)}</div></td><td class="py-3 px-3">${fmtU(r.u2)}</td><td class="py-3 px-3">${fmtU(r.u3)}</td><td class="py-3 px-3 font-black text-amber-600">🪙 ${r.d.coins}</td><td class="py-3 px-3 font-black text-amber-500">⭐ ${getTotalStars(r.d)}</td><td class="py-3 px-3 text-xs font-bold text-slate-500">${r.d.updatedAt ? new Date(r.d.updatedAt).toLocaleDateString('ar-SA') : '--'}</td></tr>`).join('');
+    }
+    function exportCSV() {
+      const headers = ['المدرسة','المعلمة','المديرة','الفصل','الاسم','لقب الشخصية','Unit2_الدرجة','Unit2_الزمن','Unit3_الدرجة','Unit3_الزمن','العملات','النجوم'];
+      const lines = ['\uFEFF' + headers.join(',')];
+      ['boys','girls'].forEach(section => ROSTERS[section].students.forEach(name => {
+        const d = getStudentData(section, name), u2 = d.units.unit2, u3 = d.units.unit3;
+        lines.push(['مدرسة حفصة بنت عمر','شذى الغامدي','جواهر القحطاني',ROSTERS[section].label,name,d.avatar.nickname||'',u2?u2.bestScore:'',u2?formatTimeMs(u2.bestTimeMs):'',u3?u3.bestScore:'',u3?formatTimeMs(u3.bestTimeMs):'',d.coins,getTotalStars(d)].map(v=>`"${String(v).replace(/"/g,'""')}"`).join(','));
+      }));
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' })); a.download = 'hafsa-wecan2-1448-results.csv'; document.body.appendChild(a); a.click(); a.remove();
+      showToast('تم تصدير CSV بنجاح!');
+    }
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+    function confirmResetAll() { state.students = {}; saveData(); clearCloudStudents(); closeResetModal(); renderTeacherDashboard(); renderLobby(); showToast('تم تصفير السجلات.'); }
+
+    window.addEventListener('DOMContentLoaded', () => { loadData(); selectRosterSection('boys'); initCloudSync(); });
+  </script>
+</body>
+</html>
