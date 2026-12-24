@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مدرسة حفصة بنت عمر | تحدي الأبطال - We Can 2 (نسخة ١٤٤٨)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'sans-serif'],
+            en: ['Fredoka', 'Cairo', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root { --bg-grid: rgba(99, 102, 241, 0.08); }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #eef2ff;
+      background-image:
+        linear-gradient(var(--bg-grid) 1.5px, transparent 1.5px),
+        linear-gradient(90deg, var(--bg-grid) 1.5px, transparent 1.5px);
+      background-size: 28px 28px;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .ltr-en { direction: ltr; unicode-bidi: isolate; font-family: 'Fredoka', 'Cairo', sans-serif; }
+    .rbx-btn { position: relative; transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease; border-width: 3px; box-shadow: 0 6px 0 rgba(15, 23, 42, 0.25); }
+    .rbx-btn:hover:not(:disabled) { filter: brightness(1.04); transform: translateY(-1px); }
+    .rbx-btn:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 rgba(15, 23, 42, 0.25); }
+    .rbx-btn-green { background: linear-gradient(180deg, #22c55e 0%, #16a34a 100%); border-color: #14532d; color: #fff; box-shadow: 0 6px 0 #14532d; }
+    .rbx-btn-blue { background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%); border-color: #0c4a6e; color: #fff; box-shadow: 0 6px 0 #0c4a6e; }
+    .rbx-btn-pink { background: linear-gradient(180deg, #f472b6 0%, #db2777 100%); border-color: #831843; color: #fff; box-shadow: 0 6px 0 #831843; }
+    .rbx-btn-amber { background: linear-gradient(180deg, #fbbf24 0%, #f59e0b 100%); border-color: #92400e; color: #451a03; box-shadow: 0 6px 0 #92400e; }
+    .rbx-btn-purple { background: linear-gradient(180deg, #a78bfa 0%, #7c3aed 100%); border-color: #4c1d95; color: #fff; box-shadow: 0 6px 0 #4c1d95; }
+    .rbx-btn-white { background: #ffffff; border-color: #1e293b; color: #0f172a; box-shadow: 0 5px 0 #94a3b8; }
+    .rbx-card { border: 3px solid #1e293b; box-shadow: 0 7px 0 #cbd5e1; border-radius: 1.5rem; background: #ffffff; }
+    .rbx-card-dark { border: 3px solid #0f172a; box-shadow: 0 8px 0 #020617; border-radius: 1.5rem; }
+    @keyframes popIn { 0% { transform: scale(0.92); opacity: 0; } 70% { transform: scale(1.03); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+    .animate-pop { animation: popIn 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards; }
+    @keyframes jumpCheer { 0%, 100% { transform: translateY(0) scale(1); } 40% { transform: translateY(-18px) scale(1.06); } 70% { transform: translateY(-6px) scale(1.02); } }
+    .animate-jump { animation: jumpCheer 0.55s ease-in-out; }
+    @keyframes shakeOops { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-8px); } 50% { transform: translateX(8px); } 75% { transform: translateX(-5px); } }
+    .animate-shake { animation: shakeOops 0.38s ease-in-out; }
+    @keyframes floatUp { 0% { opacity: 1; transform: translate(-50%, 0) scale(1); } 100% { opacity: 0; transform: translate(-50%, -70px) scale(1.25); } }
+    .floating-xp { position: fixed; z-index: 60; pointer-events: none; font-weight: 900; font-size: 1.35rem; text-shadow: 0 3px 0 #0f172a; animation: floatUp 0.95s ease-out forwards; }
+    .confetti-piece { position: fixed; top: -16px; z-index: 70; width: 11px; height: 11px; border-radius: 3px; pointer-events: none; animation: confettiFall linear forwards; }
+    @keyframes confettiFall { to { transform: translateY(105vh) rotate(720deg); opacity: 0.9; } }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b-4 border-slate-900 shadow-md">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-3 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 border-3 border-slate-900 shadow-[0_4px_0_#0f172a] flex items-center justify-center text-2xl sm:text-3xl shrink-0" aria-hidden="true">🧱</div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-lg sm:text-xl font-black text-slate-900 leading-tight">مدرسة حفصة بنت عمر</h1>
+            <span class="px-2.5 py-0.5 rounded-xl text-xs font-black bg-amber-300 text-amber-950 border-2 border-slate-900 shadow-[0_2px_0_#0f172a]">We Can 2 • نسخة ١٤٤٨</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5 mt-1">
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-[11px] sm:text-xs font-extrabold bg-emerald-100 text-emerald-
